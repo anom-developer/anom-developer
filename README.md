@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="ANOM Developer Banner" width="100%" />
+<img src="assets/snake.svg" alt="ANOM Developer Contribution Snake assembling into ANOM" width="100%" />
 
 <br/>
 

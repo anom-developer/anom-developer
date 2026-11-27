@@ -4,6 +4,5 @@
 
 <br/>
 
-<img src="assets/github-dev.svg" alt="ANOM Developer GitHub Terminal Card" width="100%" />
 
 </div>

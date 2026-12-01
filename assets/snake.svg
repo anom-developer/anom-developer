@@ -413,6 +413,7 @@
     <rect x="819" y="156" width="12" height="12" rx="2.5" fill="#161b22" />
     <rect x="834" y="66" width="12" height="12" rx="2.5" fill="#161b22" />
     <rect x="834" y="81" width="12" height="12" rx="2.5" fill="#161b22" />
+    <rect x="834" y="96" width="12" height="12" rx="2.5" fill="#161b22" />
   </g>
 
   <!-- Legend -->

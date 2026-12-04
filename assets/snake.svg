@@ -418,6 +418,7 @@
         <animate attributeName="fill" values="#39d353;#39d353;#7ee787;#161b22;#161b22;#39d353" keyTimes="0;0.775;0.800;0.830;0.94;1" dur="14s" repeatCount="indefinite" />
       </rect>
     <rect x="834" y="126" width="12" height="12" rx="2.5" fill="#161b22" />
+    <rect x="834" y="141" width="12" height="12" rx="2.5" fill="#161b22" />
   </g>
 
   <!-- Legend -->
